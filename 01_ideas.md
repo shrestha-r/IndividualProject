@@ -11,7 +11,12 @@ AI: Random Forest, XGBoost.
 Artefact: Interactive flood susceptibility map.
 
 Research: Compare model performance and explainability.
-
+Future research plans include integrating more hydrological and meteorological
+variables, such as soil moisture, evaporation, and temperature, and combining physics-based models with deep learning approaches to
+develop a more comprehensive flood forecasting model. This will enhance the robustness and transferability of the hybrid model across
+different basins. Additionally, improving the model’s interpretability by developing more intuitive and effective explanation methods
+to understand the prediction mechanisms is essential. These improvements will advance the application of data-driven models in flood
+forecasting, providing timely warning information to decision-makers, thereby supporting scientific decision-making for flood prevention and mitigation efforts, ultimately reducing loss of life and property
 Deep-Learning Integration of CNN–Transformer and U-Net for Bi-Temporal SAR Flash-Flood Detection
  
 ## Option B: AI-based flood detection using satellite imagery
